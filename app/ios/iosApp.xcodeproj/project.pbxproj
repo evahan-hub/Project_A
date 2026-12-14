@@ -247,7 +247,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.artly.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evahan.atelierhours.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -262,7 +262,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.artly.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evahan.atelierhours.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -331,9 +331,10 @@
 				FRAMEWORK_SEARCH_PATHS = "$(SRCROOT)/../../ui/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = artly.io;
-				INFOPLIST_KEY_NSCameraUsageDescription = "artly.io takes photos of the art you see.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "artly.io saves where you saw the art.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Atelier Hours";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Atelier Hours takes photos for your fragments.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Atelier Hours suggests fragments from your Screenshots. Photos are processed on this iPhone and never uploaded.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Atelier Hours saves where you found a fragment.";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -346,7 +347,8 @@
 					"-framework",
 					ArtlyUi,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.artly;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evahan.atelierhours;
 				PRODUCT_NAME = Artly;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -361,9 +363,10 @@
 				FRAMEWORK_SEARCH_PATHS = "$(SRCROOT)/../../ui/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = artly.io;
-				INFOPLIST_KEY_NSCameraUsageDescription = "artly.io takes photos of the art you see.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "artly.io saves where you saw the art.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Atelier Hours";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Atelier Hours takes photos for your fragments.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Atelier Hours suggests fragments from your Screenshots. Photos are processed on this iPhone and never uploaded.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Atelier Hours saves where you found a fragment.";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -376,7 +379,8 @@
 					"-framework",
 					ArtlyUi,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.artly;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evahan.atelierhours;
 				PRODUCT_NAME = Artly;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
