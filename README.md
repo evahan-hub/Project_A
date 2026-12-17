@@ -49,6 +49,8 @@ which concept each one belongs to, all on the iPhone. Nothing is uploaded.
 |---|---|
 | `prototype/` | The interactive web prototype: landing page, iPhone app demo with four maker accounts, onboarding, Suggestions, pieces, buyer pages and Atelier Plus. One self-contained `index.html`. Live on [GitHub Pages](https://evahan-hub.github.io/Project_A/prototype/) behind a passcode. |
 | `app/index.html` | The same web app, at [evahan-hub.github.io/Project_A/app/](https://evahan-hub.github.io/Project_A/app/). |
+| `AGENTS.md`, `CLAUDE.md` | Guide for coding agents and collaborators: product, rules, design system. |
+| `docs/decisions.md` | Product decisions, their reasons, and open questions. |
 | `docs/atelier-hours-ios-brief.md` | The build brief for the native iPhone app: architecture, data model and three milestones. |
 | `artworks`, `location`, `ui`, `app/android`, `app/ios` | The native app, a Kotlin Multiplatform project (started as artly.io), being turned into Atelier Hours for iPhone. |
 
